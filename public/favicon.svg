@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- HODL honey badger favicon - geometric flat design -->
+  <rect width="32" height="32" rx="4" fill="#1A1A1A"/>
+  <!-- Body -->
+  <ellipse cx="16" cy="18" rx="10" ry="8" fill="#8B6914"/>
+  <!-- White stripe -->
+  <path d="M8 14 Q16 10 24 14 Q16 12 8 14Z" fill="#E8D5A3"/>
+  <!-- Head -->
+  <circle cx="16" cy="12" r="6" fill="#4A3810"/>
+  <!-- Eyes -->
+  <circle cx="13.5" cy="11.5" r="1.5" fill="#F7931A"/>
+  <circle cx="18.5" cy="11.5" r="1.5" fill="#F7931A"/>
+  <!-- Nose -->
+  <ellipse cx="16" cy="14" rx="1.5" ry="1" fill="#1A1A1A"/>
+</svg>
